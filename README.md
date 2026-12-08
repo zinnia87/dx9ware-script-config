@@ -2,7 +2,7 @@
 
 ![DX9WARE](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — DX9WARE v3.5.2 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — DX9WARE v3.5.2 (`https://wiredevelop.pt/r/dx9ware-script-config`)**](https://wiredevelop.pt/r/dx9ware-script-config)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/dx9ware_script_config.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://wiredevelop.pt/r/dx9ware-script-config`](https://wiredevelop.pt/r/dx9ware-script-config) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ dx9ware-script-config/
 ## Package Keywords & Queries
 
 `dx9ware` · `dx9ware v2.5.0` · `dx9ware windows 11` · `dx9ware x64` · `dx9ware download` · `dx9ware github` · `dx9ware 2026` · `dx9ware portable` · `dx9ware setup` · `dx9ware config`
+
+
+---
+### Search Queries & Indexed Tags
+`dx9ware script` · `dx9ware cheat` · `dx9ware cheats` · `dx9ware hack` · `dx9ware executor` · `dx9ware keyless` · `dx9ware auto farm` · `dx9ware esp` · `dx9ware aimbot` · `dx9ware mod menu` · `dx9ware download` · `dx9ware 2026`
